@@ -1,0 +1,58 @@
+# --- SYSTEM ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+Thumbs.db
+
+# --- PYTHON ENVIRONMENTS ---
+.venv/
+venv/
+env/
+conda/
+*.env
+
+# --- JUPYTER ---
+.ipynb_checkpoints/
+
+# --- TORCH / YOLO WEIGHTS ---
+*.pt
+*.weights
+*.onnx
+*.pth
+
+# --- TRAINING LOGS / RESULTS ---
+runs/
+exp/
+experiments/
+outputs/
+checkpoints/
+wandb/
+yolov5/
+yolov8/
+yolo/
+train_cache/
+
+# --- DATASETS ---
+dataset/
+datasets/
+data/
+data_raw/
+dataset_raw/
+*.zip
+*.tar
+*.tar.gz
+
+# --- OTHER LARGE FILES ---
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.png
+*.jpg
+*.jpeg
+
+# --- IDE FILES ---
+.vscode/
+.idea/
